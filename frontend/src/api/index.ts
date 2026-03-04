@@ -45,6 +45,8 @@ export const questionAPI = {
   getByPlanet: (planetId: string) => api.get(`/questions/planet/${planetId}`),
   getAsked: () => api.get('/questions/asked'),
   getReceived: () => api.get('/questions/received'),
+  getReceivedByPlanet: (planetId: string) =>
+    api.get(`/questions/planet/${planetId}/received`),
   answer: (id: string, answer: string) => api.put(`/questions/${id}/answer`, { answer })
 };
 

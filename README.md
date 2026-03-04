@@ -232,6 +232,10 @@ http://localhost:5173
     ]
     ```
 
+- `GET /api/questions/planet/:planetId/received` - 获取当前用户在某个星球未回答的问题  
+  - 说明：在指定星球内，筛选出「当前登录用户是解答人」且「还没有 answer 字段」的问题
+  - 鉴权：需要登录（携带 JWT），在请求头添加 `Authorization: Bearer <JWT>`
+
 - `PUT /api/questions/:id/answer` - 回答某个未回答的问题  
   - 说明：由当前登录用户为自己负责的问题填写回答内容，只能回答分配给自己的问题
   - 请求体：

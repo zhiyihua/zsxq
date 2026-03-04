@@ -71,6 +71,22 @@ router.get('/received', auth, async (req: AuthRequest, res) => {
   }
 });
 
+router.get('/planet/:planetId/received', auth, async (req: AuthRequest, res) => {
+  try {
+    const questions = await Question.find({
+      planet: req.params.planetId,
+      answerer: req.userId,
+      answer: { $exists: false }
+    })
+      .populate('planet', 'name')
+      .populate('asker', 'username email')
+      .sort({ createdAt: -1 });
+    res.json(questions);
+  } catch (error) {
+    res.status(500).json({ message: 'Server error' });
+  }
+});
+
 router.put('/:id/answer', auth, async (req: AuthRequest, res) => {
   try {
     const { answer } = req.body;
