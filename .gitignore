@@ -1,0 +1,159 @@
+# ==================== 依赖文件 ====================
+node_modules/
+.pnpm-store/
+.yarn/
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# ==================== 日志文件 ====================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.logs
+
+# ==================== 构建输出 ====================
+# 后端构建输出
+dist/
+build/
+
+# 前端构建输出
+dist/
+out/
+.next/
+.gatsby/
+.craco/
+
+# ==================== 环境变量 ====================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.development
+.env.production
+*.env
+.env.*
+
+# ==================== 数据库 ====================
+# MongoDB
+data/
+mongodata/
+*.ns
+*.0
+*.1
+*.2
+dump.rdb
+dump/
+
+# Redis
+dump.rdb
+
+# ==================== TypeScript 相关 ====================
+*.tsbuildinfo
+tsconfig.tsbuildinfo
+
+# ==================== 编辑器/IDE ====================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+*.sublime-*
+*.code-workspace
+
+# ==================== 测试覆盖 ====================
+coverage/
+.nyc_output/
+test-results/
+reports/
+
+# ==================== 包管理锁文件 ====================
+# 根据你使用的包管理器保留一个
+# npm
+package-lock.json
+# 或 yarn
+yarn.lock
+# 或 pnpm
+pnpm-lock.yaml
+# 或 bun
+bun.lockb
+
+# ==================== 前端特定 (React + Vite) ====================
+# Vite
+.vite/
+.vercel/
+.netlify/
+
+# React
+.eslintcache
+.craco/
+
+# 缓存
+.turbo/
+.parcel-cache/
+.cache/
+
+# ==================== 后端特定 (Node.js + Express) ====================
+# 进程ID
+*.pid
+.pid
+
+# 上传文件
+uploads/
+public/uploads/
+static/uploads/
+temp/
+
+# ==================== 安全证书 ====================
+*.pem
+*.key
+*.crt
+*.cer
+*.pfx
+*.p12
+
+# ==================== Docker ====================
+docker-compose.override.yml
+*.dockerignore
+Dockerfile.*
+
+# ==================== 临时文件 ====================
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# ==================== 操作系统 ====================
+[Ll]ibrary/
+[Tt]humbs.db
+*[Dd]esktop.ini
+*.lnk
+*.ico
+*.icns
+*.cur
+
+# ==================== 包管理工具 ====================
+.npm
+.node_repl_history
+.yarn-integrity
+.yarnrc.yml
+.pnpmfile.cjs
+.yarn/plugins
+.yarn/sdks
+.yarn/versions
